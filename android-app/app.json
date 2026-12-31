@@ -2,7 +2,7 @@
   "expo": {
     "name": "Tummoc",
     "slug": "tummoc",
-    "version": "3.6.9",
+    "version": "3.6.10",
     "scheme": "tummoc",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -13,7 +13,7 @@
     },
     "android": {
       "package": "org.transhelp.bykerr.clone",
-      "versionCode": 369,
+      "versionCode": 370,
       "adaptiveIcon": {
         "backgroundColor": "#0E2D39",
         "foregroundImage": "./assets/android-icon-foreground.png"

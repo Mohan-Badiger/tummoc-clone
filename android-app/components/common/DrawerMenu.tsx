@@ -26,6 +26,7 @@ import {
   Settings,
 } from 'lucide-react-native';
 import { colors, typography, spacing, radii } from '../../theme';
+import { APP_CONFIG } from '../../constants/config';
 
 interface DrawerMenuProps {
   visible: boolean;
@@ -159,7 +160,7 @@ export const DrawerMenu: React.FC<DrawerMenuProps> = ({
                 style={styles.drawerLogo}
                 resizeMode="contain"
               />
-              <Text style={styles.versionText}>v3.6.9</Text>
+              <Text style={styles.versionText}>{APP_CONFIG.appVersion}</Text>
 
               {/* Social Media Circular Buttons */}
               <View style={styles.socialRow}>

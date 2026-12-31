@@ -1,9 +1,11 @@
+import { expo } from '../app.json';
+
 /**
  * Core application constants matched to the original Tummoc target app.
  */
 export const APP_CONFIG = {
   appName: 'Tummoc',
-  appVersion: 'v3.6.9',
+  appVersion: `v${expo.version}`,
   androidPackageName: 'org.transhelp.bykerr.clone',
   targetCity: 'Bengaluru',
   defaultLanguage: 'English',

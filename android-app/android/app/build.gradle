@@ -92,8 +92,8 @@ android {
         applicationId 'org.transhelp.bykerr.clone'
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
-        versionCode 369
-        versionName "3.6.9"
+        versionCode 370
+        versionName "3.6.10"
 
         buildConfigField "String", "REACT_NATIVE_RELEASE_LEVEL", "\"${findProperty('reactNativeReleaseLevel') ?: 'stable'}\""
     }

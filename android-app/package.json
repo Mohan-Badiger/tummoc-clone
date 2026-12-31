@@ -1,6 +1,6 @@
 {
   "name": "android-app",
-  "version": "1.0.0",
+  "version": "3.6.10",
   "main": "index.ts",
   "dependencies": {
     "@react-navigation/bottom-tabs": "^7.22.0",

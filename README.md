@@ -7,8 +7,8 @@
   **A pixel-perfect, standalone Android recreation of the official Tummoc mobile transit application built with React Native, TypeScript, and Expo.**
 
   <p align="center">
-    <a href="https://github.com/Mohan-Badiger/tummoc-clone/releases/download/v3.6.9/Tummoc-v3.6.9.apk">
-      <img src="https://img.shields.io/badge/⚡_Download-Tummoc_v3.6.9_APK-0E2D39?style=for-the-badge&logo=android&logoColor=white" alt="Download APK" />
+    <a href="https://github.com/Mohan-Badiger/tummoc-clone/releases/download/v3.6.10/Tummoc-v3.6.10.apk">
+      <img src="https://img.shields.io/badge/⚡_Download-Tummoc_v3.6.10_APK-0E2D39?style=for-the-badge&logo=android&logoColor=white" alt="Download Tummoc v3.6.10 APK" />
     </a>
     <a href="https://github.com/Mohan-Badiger/tummoc-clone/releases/latest">
       <img src="https://img.shields.io/github/v/release/Mohan-Badiger/tummoc-clone?style=for-the-badge&color=00A896" alt="Latest Release" />
@@ -33,14 +33,15 @@
 
 ## 📲 Direct APK Download (No Expo Go Required!)
 
-The application is distributed as a **100% standalone Android release package** (`.apk`) with all Hermes bytecode bundles, vector assets, and native fonts embedded offline. It installs directly on any Android device without requiring Expo Go or development servers.
+This unofficial Android demo runs without Expo Go or a development server. The sample passes and tickets cannot be used for travel.
 
 | Package | Version | Architecture | Direct Download |
 | :--- | :--- | :--- | :--- |
-| **Tummoc Standalone App** | `v3.6.9` | `arm64-v8a` / `armeabi-v7a` | [📥 **Download Tummoc-v3.6.9.apk**](https://github.com/Mohan-Badiger/tummoc-clone/releases/download/v3.6.9/Tummoc-v3.6.9.apk) *(46.5 MB)* |
+| **Tummoc (latest)** | `v3.6.10` | `arm64-v8a` / `armeabi-v7a` | [📥 **Download Tummoc-v3.6.10.apk**](https://github.com/Mohan-Badiger/tummoc-clone/releases/download/v3.6.10/Tummoc-v3.6.10.apk) |
+| Tummoc (previous) | `v3.6.9` | `arm64-v8a` / `armeabi-v7a` | [Download Tummoc-v3.6.9.apk](https://github.com/Mohan-Badiger/tummoc-clone/releases/download/v3.6.9/Tummoc-v3.6.9.apk) |
 
 > **Installation Quick Guide**:
-> 1. Download [`Tummoc-v3.6.9.apk`](https://github.com/Mohan-Badiger/tummoc-clone/releases/download/v3.6.9/Tummoc-v3.6.9.apk) on your Android device.
+> 1. Download [`Tummoc-v3.6.10.apk`](https://github.com/Mohan-Badiger/tummoc-clone/releases/download/v3.6.10/Tummoc-v3.6.10.apk) on your Android device.
 > 2. Open the file and tap **Install** (if prompted, toggle *Allow installation from this source*).
 > 3. Launch **Tummoc** directly from your app drawer!
 
@@ -125,8 +126,7 @@ tummoc-clone/
 │   ├── theme/                     # Authentic color palette & typography tokens
 │   ├── app.json                   # Expo production configuration & Android permissions
 │   └── eas.json                   # EAS Build profile settings
-├── README.md                      # Project documentation
-└── Tummoc-v3.6.9.apk              # Standalone release APK binary
+└── README.md                      # Project documentation and APK links
 ```
 
 ---
@@ -178,7 +178,8 @@ Every push to the `main` branch automatically triggers our GitHub Actions pipeli
 1. Provisions an Ubuntu runner with **Java 17** and **Node.js 22**.
 2. Restores and links all React Native dependencies.
 3. Builds the standalone release APK via `./gradlew assembleRelease`.
-4. Uploads the `.apk` as a downloadable artifact and publishes it to [GitHub Releases](https://github.com/Mohan-Badiger/tummoc-clone/releases).
+4. Verifies the APK signature and version, then uploads the APK as a downloadable artifact.
+5. Publishes new versions to [GitHub Releases](https://github.com/Mohan-Badiger/tummoc-clone/releases). Existing releases and their APKs stay unchanged.
 
 ---
 

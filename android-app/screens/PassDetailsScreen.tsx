@@ -144,17 +144,17 @@ export const PassDetailsScreen: React.FC = () => {
 
               <View style={styles.fieldGroup}>
                 <Text style={styles.fieldLabel}>Pass purchase date</Text>
-                <Text style={styles.fieldValue}>21 Nov 2026, 08:52 AM</Text>
+                <Text style={styles.fieldValue}>21 Dec 2026, 08:52 AM</Text>
               </View>
 
               <View style={styles.fieldGroup}>
                 <Text style={styles.fieldLabel}>Pass valid from</Text>
-                <Text style={styles.fieldValue}>21 Nov 2026, 12:00 AM</Text>
+                <Text style={styles.fieldValue}>21 Dec 2026, 12:00 AM</Text>
               </View>
 
               <View style={[styles.fieldGroup, { marginBottom: 0 }]}>
                 <Text style={styles.fieldLabel}>Pass valid till</Text>
-                <Text style={styles.fieldValue}>20 Dec 2026, 11:59 PM</Text>
+                <Text style={styles.fieldValue}>21 Jan 2027, 11:59 PM</Text>
               </View>
             </View>
 

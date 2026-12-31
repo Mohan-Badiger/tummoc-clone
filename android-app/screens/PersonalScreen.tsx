@@ -31,6 +31,7 @@ import { RootStackParamList } from '../types/navigation';
 import { useUserStore } from '../store/userStore';
 import { SelectProfileSheet } from '../components/common/SelectProfileSheet';
 import { colors, typography, spacing, radii } from '../theme';
+import { APP_CONFIG } from '../constants/config';
 
 type NavigationProp = NativeStackNavigationProp<RootStackParamList>;
 
@@ -139,7 +140,7 @@ export const PersonalScreen: React.FC = () => {
             style={styles.footerLogo}
             resizeMode="contain"
           />
-          <Text style={styles.versionText}>v3.6.9</Text>
+          <Text style={styles.versionText}>{APP_CONFIG.appVersion}</Text>
 
           <View style={styles.socialRow}>
             {['f', 'X', 'in', 'ig'].map((network, idx) => (
